@@ -23,3 +23,7 @@
 
 # Swap files created by vi/vim editor
 *.swp
+
+# Doc files allowed in pdf format
+*.pptx
+*.docx
