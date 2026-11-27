@@ -27,3 +27,5 @@
 # Doc files allowed in pdf format
 *.pptx
 *.docx
+# Exclude directories
+docs/instructor/
